@@ -12,5 +12,7 @@ Paskirtos užduotys:
 Rezultatai:
 Sprintas buvo baigtas sėkmingai, užbaigus visas paskirtas užduotis laiku. Dabar turime minimalų žaidimą, kurį kitame sprinte galėsime tobulinti, keldami piešinius, užbaigdami lygį, tobulindami dirtinį intelektą ir pan.
 
-!https://imgur.com/a/4XjeKm6(Sprinto burndown grafikas)!
-Sprinto burndown grafikas
+https://imgur.com/a/4XjeKm6 (Sprinto burndown grafikas)
+
+Kas nepasisekė:
+* 
