@@ -21,4 +21,6 @@ Kas nepasisekė:
 * Darbas galėtų būti pastovesnis.
 
 Žinomi bug'ai po sprinto:
-* 
+* Šokant nuo kopėčių šuolis dažnai neįvyksta (reikėtų žiūrėti veikėjų judėjimo mode'ą šuolio metu ir pridėti papildomos logikos).
+* Pradinis lygis užfiksuojamas kaip pradini lygis tik supaketavus žaidimą.
+* Skraidantis priešas kartais grįžta į patruliavimo poziciją per lėtai (koreaguoti greitį ir sferų dydžius).
