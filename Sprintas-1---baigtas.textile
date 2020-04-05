@@ -1,0 +1,16 @@
+Pagrindinis sprinto tikslas - sukurti pagrindinį žaidimo funkcijonalumą ir turėti minimalų produktą.
+
+Sprinto trukmė - 2 savaitės.
+
+Paskirtos užduotys:
+* Karolis Balčiūnas - paruošti pradinį projektą ir sukurti pirmuosius priešus 2 tipų priešus: skraidančius ir vaikštančius.
+* Tomas Butkus - sukurti pradinę vartotojo sąsają: pagrindinis ir pause menu, žaidėjo statistika realiu laiku.
+* Aistis Olendra - sukurti pirmąsias žaidimo kontrapcijas, tokias kaip durys, skraidančios platformos ir t.t.
+* Aironas Rutkauskas - pradėti piešti žaidimo veikėjus ir kurti jiems animacijas.
+* Arnas Dulinskas - pradėti kurti pradinį žaidimo lygį - mokslininko laboratoriją.
+
+Rezultatai:
+Sprintas buvo baigtas sėkmingai, užbaigus visas paskirtas užduotis laiku. Dabar turime minimalų žaidimą, kurį kitame sprinte galėsime tobulinti, keldami piešinius, užbaigdami lygį, tobulindami dirtinį intelektą ir pan.
+
+!https://imgur.com/a/4XjeKm6(Sprinto burndown grafikas)!
+Sprinto burndown grafikas
