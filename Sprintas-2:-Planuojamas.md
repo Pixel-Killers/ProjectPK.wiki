@@ -1,1 +1,0 @@
-Šis sprintas šiuo metu dar planuojamas.
