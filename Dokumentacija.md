@@ -1,4 +1,4 @@
-# Žaidimo kontrolės:
+### Žaidimo kontrolės:
 * A - judėjimas į kairę
 * D - judėjimas į dešinę
 * Spacebar - šuolis
