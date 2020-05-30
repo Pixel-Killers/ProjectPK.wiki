@@ -1,4 +1,5 @@
-### Žaidimo kontrolės:
+## Žaidimo kontrolės:
+### Pelė/klaviatūra:
 * A - judėjimas į kairę
 * D - judėjimas į dešinę
 * Spacebar - šuolis
@@ -8,3 +9,13 @@
 * P - pauzės meniu iškvietimas
 * I - inventorius
 * E - interakcija su daiktu
+### Kontroleris:
+* Svirtelės X ašis - judėjimas kairėn ir dešinėn
+* Svirtelės Y ašis - judėjimas aukštyn ir žemyn
+* Dešinys petis - ataka
+* Viršutinis mygtukas - inventorius
+* Apatinis mygtukas - šuolis
+* Specialus kairysis - pauzė
+* Kairys trigeris - hotbaro pirmas langelis
+* D-Pad'as - hotbaro 2-5 langeliai
+* Kairys mygtukas - interakcija
